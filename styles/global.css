@@ -41,5 +41,59 @@
   --body-xs-regu: 400 .75rem/auto var(--font-family);
   --body-xs-semi: 600 .75rem/auto var(--font-family);
 
+}
 
+body {
+  padding: 1.25rem;
+  padding-right: 1.25rem;
+  font: var(--body-sm-regu);
+  color: var(--text-body);
+  background-color: var(--shape-background);
+  overflow: hidden;
+}
+
+h1 {
+  font: var(--logo);
+  color: var(--pink);
+  margin-bottom: .25rem;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+#app {
+  display: grid;
+  grid-template-columns: 33.6% 66.4%;
+  gap: 1.25rem;
+  height: 100vh;
+  overflow: hidden;
+  
+}
+
+aside {
+  margin-left: auto;
+  background-image: url(../assets/images/Background.png);
+  background-repeat: no-repeat;
+  background-size: cover;
+  border-radius: .75rem;
+  height: 45.5rem;
+  width: 25rem;
+  & div {
+    padding: 2rem;
+
+    img {
+      height: 3rem;
+      margin-bottom: 1rem;
+    }
+  }
+}
+
+main {
+  background-color: var(--shape-body);
+  overflow: auto;
+  width: 51.25rem;
+  border-radius: .75rem;
+  padding: 5rem 8.125rem;
 }
