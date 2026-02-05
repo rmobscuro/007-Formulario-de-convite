@@ -23,7 +23,46 @@
       <div>
         <h2>Crie seu convite</h2>
       </div>
-      
+      <form>
+        <fieldset class="event">
+          <img src="assets/icons/calendar.svg" alt="Ícone de calendário">
+          <legend>Sobre o evento</legend>
+          <div class="input-wrapper">
+            <label for="title">Título</label>
+            <input type="text" id="title" name="title" placeholder="Nome do evento">
+          </div>
+          <div class="input-wrapper">
+            <label for="init-time">Início</label>
+            <input type="datetime-local" id="init-time" name="init-time" min="2000-01-01T00:00" max="2030-12-31T23:59" placeholder="DD/MM/AAAA, --:--" lang="pt-BR">
+          </div>
+          <div class="input-wrapper">
+            <label for="finish-time">Fim</label>
+            <input type="datetime-local" id="finish-time" name="finish-time" min="2000-01-01T00:00" max="2030-12-31T23:59" placeholder="DD/MM/AAAA, --:--" lang="pt-BR">
+          </div>
+          <div class="radio-wrapper">
+            <div class="radio-inner">
+              <div class="radio-image"></div>
+              <input type="radio" name="tipo" value="in-person" id="in-person">
+              <img src="assets/icons/building-2.svg" alt="Ícone de sol com nuvem">
+              <label for="in-person">Presencial</label>
+            </div>
+            <div class="radio-inner">
+              <div class="radio-image"></div>
+              <input type="radio" name="tipo" value="online" id="online">
+              <img src="assets/icons/video.svg" alt="Ícone de sol com nuvem">
+              <label for="online">Online</label>
+            </div>
+          </div>
+          <div class="input-wrapper">
+            <label for="local">Local</label>
+            <input type="text" id="local" name="local" placeholder="Link ou endereço">
+          </div>
+          <div class="textarea-wrapper">
+            <label for="description">Descrição</label>
+            <textarea id="description" name="description" cols="30" rows="4" placeholder="Escreva sobre os detalhes do evento"></textarea>
+          </div>
+        </fieldset>
+      </form>
     </main>
   </div>
 </body>
