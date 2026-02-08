@@ -12,7 +12,6 @@ legend {
   font: var(--heading-sd);
   color: var(--text-heading);
   margin-bottom: 1.5rem;
-
   display: flex;
   align-items: center;
   gap: .75rem;
@@ -28,27 +27,30 @@ label {
   gap: 1rem;
 }
 
-fieldset + fieldset {
+fieldset+fieldset {
   margin-top: 3rem;
 }
 
 input,
 textarea {
   margin-top: .75rem;
-  margin-bottom: .5rem;
   width: 100%;
   height: 3rem;
-  padding-inline: 1rem;
+  padding: 1rem;
   border-radius: .5rem;
-  border: 2px solid var(--input-stroke);
+  border: 1px solid var(--input-stroke);
   background-color: var(--input-base);
+  color: var(--text-heading);
+  font: var(--body-md-regu);
 }
 
-input::placeholder {
+input::placeholder,
+textarea::placeholder {
   color: var(--input-placeholder);
+  font: var(--body-md-regu);
 }
 
-& input[type="datetime-local"] {
+input[type="datetime-local"] {
   color: var(--input-placeholder);
   font: var(--body-md-regu);
   text-transform: uppercase;
@@ -66,7 +68,7 @@ input::placeholder {
   border-radius: .5rem;
   background-color: var(--input-base);
   margin-top: .75rem;
-  
+
   .radio-inner {
     display: flex;
     align-items: center;
@@ -75,13 +77,15 @@ input::placeholder {
     gap: .5rem;
     font: var(--body-sm-regu);
     color: var(--text-body);
-    
+
     & img {
       width: 1rem;
       object-fit: 1/1;
     }
-      
-    & input, & input:hover, & input:focus {
+
+    & input,
+    & input:hover,
+    & input:focus {
       all: unset;
       position: absolute;
       inset: 0;
@@ -102,32 +106,40 @@ input::placeholder {
   }
 }
 
-input,
 textarea {
-  &:invalid {
-    border: .125rem solid var(--danger);
+  overflow: hidden;
+  height: 7.7rem;
+}
+
+.error {
+  display: none;
+  align-items: center;
+  gap: .5rem;
+  font: var(--body-xs-regu);
+  color: var(--danger);
+  margin-top: .5rem;
+
+  img {
+    width: 1rem;
+    object-fit: 1/1;
+    filter: invert(69%) sepia(47%) saturate(6059%) hue-rotate(324deg) brightness(95%) contrast(111%);
   }
+}
 
-  &[required]+.error {
-    display: flex;
-    align-items: center;
-    gap: .5rem;
-    font: var(--body-xs-regu);
-    color: var(--danger);
-    margin-top: .0rem;
+input:focus-within,
+textarea:focus-within {
+  outline: 1px solid var(--brand-light);
+}
 
-    img {
-      width: 1rem;
-      object-fit: 1/1;
-      filter: invert(69%) sepia(47%) saturate(6059%) hue-rotate(324deg) brightness(95%) contrast(111%);
+.input-wrapper,
+.textarea-wrapper {
+
+  & input:not(:focus):invalid,
+  & textarea:invalid:not(:focus) {
+    outline: 1px solid var(--danger);
+
+    &+.error {
+      display: flex;
     }
-  }
-
-  &:not(:focus):valid+.error {
-    display: none;
-  }
-
-  & input:not(:focus):invalid~.error {
-    display: flex;
   }
 }

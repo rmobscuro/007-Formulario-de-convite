@@ -29,10 +29,10 @@
           
           <div class="input-wrapper">
             <label for="title">Título</label>
-            <input type="text" id="title" name="title" placeholder="Nome do evento" pattern="[a-zA-Z]{5,100}" required>
+            <input type="text" id="title" name="title" placeholder="Nome do evento" pattern="[a-zA-Z]{5,100}">
             <div class="error">
               <img src="./assets/icons/circle-alert.svg" alt="Ícone de alerta">
-              <span>Campo obrigatório</span>
+              <span>Error message</span>
             </div>
           </div>
           
@@ -67,10 +67,10 @@
             
             <div class="input-wrapper">
               <label for="local">Local</label>
-              <input type="text" id="local" name="local" placeholder="Link ou endereço" required>
+              <input type="text" id="local" name="local"  pattern="[a-zA-Z0-9]{5,60}" placeholder="Link ou endereço">
               <div class="error">
                 <img src="./assets/icons/circle-alert.svg" alt="Ícone de alerta">
-                <span>Campo obrigatório</span>
+                <span>Error message</span>
               </div>
             </div>
             
@@ -78,10 +78,10 @@
 
           <div class="textarea-wrapper">
             <label for="description">Descrição</label>
-            <textarea id="description" name="description" cols="30" rows="10" pattern="[a-zA-Z0-9]{4,75}" placeholder="Escreva sobre os detalhes do evento" required></textarea>
+            <textarea id="description" name="description" minlength="5" pattern="[a-zA-Z0-9]{5,100}" placeholder="Escreva sobre os detalhes do evento"></textarea>
             <div class="error">
               <img src="./assets/icons/circle-alert.svg" alt="Ícone de alerta">
-              <span>Campo obrigatório</span>
+              <span>Error message</span>
             </div>
           </div>
         </fieldset>
