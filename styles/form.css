@@ -143,3 +143,96 @@ textarea:focus-within {
     }
   }
 }
+
+.radio-colors {
+  display: flex;
+  justify-content: space-between;
+  gap: .75rem;
+
+}
+
+.radio-color input[type="radio"] {
+  appearance: none;
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  border-radius: 50%;
+  border: .5rem solid var(--shape-button);
+  cursor: pointer;
+}
+
+.radio-color input[type="radio"]:hover {
+  border: .5rem solid var(--shape-hover);
+}
+
+.radio-color input[type="radio"]:checked {
+  border: .5rem solid var(--shape-button);
+  outline: 2px solid #59B2FF;
+}
+
+.radio-color:nth-child(1) input {
+  background-color: var(--brand-light);
+}
+
+.radio-color:nth-child(2) input {
+  background-color: #6A59FF;
+}
+
+.radio-color:nth-child(3) input {
+  background-color: #B259FF;
+}
+
+.radio-color:nth-child(4) input {
+  background-color: #FF59F9;
+}
+
+.radio-color:nth-child(5) input {
+  background-color: #FF598B;
+}
+
+.radio-color:nth-child(6) input {
+  background-color: var(--danger);
+}
+
+.radio-color:nth-child(7) input {
+  background-color: #FF8B59;
+}
+
+.radio-color:nth-child(8) input {
+  background-color: #FFCD59;
+}
+
+.radio-color:nth-child(9) input {
+  background-color: #E1FF59;
+}
+
+.radio-color:nth-child(10) input {
+  background-color: #59FF91;
+}
+
+.radio-color:nth-child(11) input {
+  background-color: #59FFF9;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: .5rem;
+
+  .card {
+    display: grid;
+    align-items: center;
+    justify-items: center;
+    border-radius: .5rem;
+    background-color: var(--input-stroke);
+    padding: .25rem;
+    width: 8.375rem;
+
+    img {
+      border-radius: .25rem;
+      height: 4rem;
+    }
+    p {
+      padding-block: .5rem;
+    }
+  }
+}
