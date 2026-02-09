@@ -213,26 +213,57 @@ textarea:focus-within {
   background-color: #59FFF9;
 }
 
+#tema {
+  label {
+    font: var(--body-sm-regu);
+    color: var(--text-heading);
+
+  }
+}
+
 .cards {
   display: grid;
   grid-template-columns: repeat(4, 1fr);
+
   gap: .5rem;
+  margin-top: 1rem;
 
   .card {
     display: grid;
     align-items: center;
     justify-items: center;
+    background-color: var(--shape-button);
+    border: 2px solid var(--shape-button);
     border-radius: .5rem;
-    background-color: var(--input-stroke);
-    padding: .25rem;
-    width: 8.375rem;
+    padding: .25rem .25rem .5rem;
+    position: relative;
+
+    &:hover {
+      background-color: var(--shape-hover);
+    }
+
+    &:has(:checked) {
+      border: 2px solid var(--brand-light);
+    }
+
+    & input {
+      all: unset;
+      position: absolute;
+      inset: 0;
+      cursor: pointer;
+      appearance: none;
+      -webkit-appearance: none;
+      -moz-appearance: none;
+    }
 
     img {
       border-radius: .25rem;
-      height: 4rem;
+      width: 100%;
+      object-fit: cover;
     }
-    p {
-      padding-block: .5rem;
+
+    label {
+      padding-top: .5rem;
     }
   }
 }

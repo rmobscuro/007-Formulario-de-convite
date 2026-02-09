@@ -23,7 +23,7 @@
   --font-logo: "Leckerli One", cursive;
   --font-title: "Baloo 2", sans-serif;
   --font-family: "Open Sans", sans-serif;
-  --logo: 400 2, 5rem/auto var(--font-logo);
+  --logo: 400 2.5rem/auto var(--font-logo);
   --heading-md: 700 1.75rem/auto var(--font-title);
   --heading-sd: 700 1.125rem/auto var(--font-title);
   --body-md-regu: 400 1rem/auto var(--font-family);
@@ -71,13 +71,13 @@ aside {
 
   & div {
     padding: 2rem;
-
+    
     & h1 {
-      font: 400 2, 5rem var(--font-logo);
-      color: var(--pink);
+      font: var(--logo);
+      color: #FF598B;
       margin-bottom: .25rem;
     }
-
+    
     & img {
       height: 3rem;
       margin-bottom: 1rem;
