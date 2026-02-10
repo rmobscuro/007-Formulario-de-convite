@@ -3,7 +3,7 @@
 <head>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Leckerli+One&family=Baloo+2:wght@400;700&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@400..800&family=Leckerli+One&family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap" rel="stylesheet">
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Formulário de convite</title>
@@ -217,21 +217,78 @@
           <div class="grid">
             <div>
               <label>Estilo</label>
-              <div class="checkbox">
+              <div class="checkbox esp">
                 <div class="toggle"></div>
                 <input type="checkbox" name="estilo" id="toggle" class="toggle-claro">
                 <label for="toggle" class="label-toggle"></label>
               </div>
             </div>
-            
+
             <div>
               <label>Foto de capa</label>
-              <input type="file" name="imag" accept="image/*">
-              <div class="error">
-                <img src="./assets/icons/circle-alert.svg" alt="Ícone de alerta">
-                <span>Error message</span>
+              <div class="file-img">
+                <label for="file-image">
+                  <img src="assets/icons/upload.svg" alt="Ícone de upload">
+                  <span>Selecionar</span>
+                </label>
+                <input type="file" name="file-image" id="file-image" accept="image/*">
               </div>
             </div>
+          </div>
+
+        </fieldset>
+
+        <fieldset class="contact">
+          <legend><img src="assets/icons/contact.svg" alt="Ícone de contato">Dados para contato</legend>
+          
+          <div class="input-wrapper">
+            <label for="name">Nome</label>
+            <input type="text" id="name" name="name" placeholder="Nome completo" pattern="[a-zA-Z]{5,100}">
+            <div class="error">
+              <img src="./assets/icons/circle-alert.svg" alt="Ícone de alerta">
+              <span>Campo obrigatório</span>
+            </div>
+          </div>
+          
+          <div class="grid">
+
+            <div class="input-wrapper">
+              <label for="mail">E-mail</label>
+              <input type="email" id="mail" name="mail" pattern=".+@.+\.com" placeholder="exemplo@email.com">
+              <div class="error">
+                <img src="./assets/icons/circle-alert.svg" alt="Ícone de alerta">
+                <span>Campo obrigatório</span>
+              </div>
+            </div>
+            
+            <div class="input-wrapper">
+              <label for="fone">Telefone</label>
+              <input type="tel" id="fone" name="fone" placeholder="(99) 99999-9999" pattern="[0-9]{10,11}">
+              <div class="error">
+                <img src="./assets/icons/circle-alert.svg" alt="Ícone de alerta">
+                <span>Campo obrigatório</span>
+              </div>
+            </div>
+          </div>
+        </fieldset>
+
+        <fieldset class="term">
+          <div class="checkbox">
+            <div class="check-box"></div>
+            <input type="checkbox" name="check-1" id="check-1">
+            <label for="check-1">Li e concordo com os <strong>Termos e Condições</strong> e com a <strong>Política de Privacidade</strong></label>
+          </div>
+
+          <div class="checkbox">
+            <div class="check-box"></div>
+            <input type="checkbox" name="check-2" id="check-2">
+            <label for="check-2">Aceito receber atualizações e promoções por e-mail</label>
+          </div>
+
+          <div class="checkbox">
+            <div class="check-box"></div>
+            <input type="checkbox" name="check-3" id="check-3">
+            <label for="check-3">Aceito receber atualizações e promoções por SMS</label>
           </div>
         </fieldset>
       </form>

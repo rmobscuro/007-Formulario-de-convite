@@ -24,11 +24,9 @@ label {
 .grid {
   display: grid;
   gap: 1rem;
-}
-.event .grid {
   grid-template-columns: 1fr 1fr;
-  
 }
+
 .custom .grid {
   grid-template-columns: 30% 1fr;
 
@@ -275,34 +273,55 @@ textarea:focus-within {
   }
 }
 
+.esp {
+  height: 3rem;
+  margin-top: .75rem;
+
+}
+
 .checkbox {
   position: relative;
   display: flex;
   align-items: center;
   gap: .75rem;
-  height: 3rem;
-  margin-top: .75rem;
 
   & [type="checkbox"] {
     all: unset;
     position: absolute;
     inset: 0;
   }
+
   .toggle {
     width: 4rem;
     height: 2rem;
     background-image: url(../assets/icons/toggle-off.svg);
   }
   
+  .check-box {
+    width: 1.25rem;
+    height: 1.25rem;
+    background-image: url(../assets/icons/checkbox-unchecked.svg);
+  }
+
   &:hover, &:focus-within {
+
     .toggle {
       border: 1px solid var(--brand-light);
       border-radius: 1rem;
+    }
+
+    .check-box {
+      border: 1px solid var(--brand-light);
+      border-radius: .25rem;
     }
   }
   
   &:has(:checked) .toggle{
     background-image: url(../assets/icons/toggle-on.svg);
+  }
+
+  &:has(:checked) .check-box{
+    background-image: url(../assets/icons/checkbox-checked.svg);
   }
 
   .label-toggle::before {
@@ -311,5 +330,45 @@ textarea:focus-within {
 
   .toggle-claro:checked + .label-toggle::before {
     content: "Claro";
+  }
+}
+
+.file-img {
+  display: flex;
+  align-items: center;
+  height: 3rem;
+  margin-top: .75rem;
+  gap: .75rem;
+
+  label {
+    cursor: pointer;
+    background-color: var(--shape-button);
+    border-radius: .5rem;
+    display: flex;
+    align-items: center;
+    gap: .5rem;
+    height: 2.5rem;
+    padding-inline: .75rem;
+    font: var(body-sm-semi);
+
+    img {
+      width: 1rem;
+      object-fit: 1/1;
+      filter: invert(78%) sepia(50%) saturate(4607%) hue-rotate(182deg) brightness(99%) contrast(108%);
+    }
+
+    &:hover {
+      background-color: var(--shape-hover);
+    }
+  }
+
+  & input {
+    all: unset;
+    font: var(--body-md-regu);
+    color: var(--input-placeholder);
+
+    &::file-selector-button {
+      display: none;
+    }
   }
 }

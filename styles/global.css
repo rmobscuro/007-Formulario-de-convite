@@ -4,6 +4,7 @@
   box-sizing: border-box;
 }
 
+
 :root {
   --brand-light: #59B2FF;
   --brand-mid: #3487CF;
@@ -20,19 +21,15 @@
   --text-body: #C8CDD0;
   --text-heading: #F9F9F9;
 
-  --font-logo: "Leckerli One", cursive;
-  --font-title: "Baloo 2", sans-serif;
-  --font-family: "Open Sans", sans-serif;
-  --logo: 400 2.5rem/auto var(--font-logo);
-  --heading-md: 700 1.75rem/auto var(--font-title);
-  --heading-sd: 700 1.125rem/auto var(--font-title);
-  --body-md-regu: 400 1rem/auto var(--font-family);
-  --body-md-semi: 600 1rem/auto var(--font-family);
-  --body-sm-regu: 400 .875rem/auto var(--font-family);
-  --body-sm-semi: 600 .875rem/auto var(--font-family);
-  --body-xs-regu: 400 .75rem/auto var(--font-family);
-  --body-xs-semi: 600 .75rem/auto var(--font-family);
-
+  --logo: 400 2.5rem 'Leckerli One', cursive;
+  --heading-md: 700 1.75rem 'Baloo 2', sans-serif;
+  --heading-sd: 700 1.125rem 'Baloo 2', sans-serif;
+  --body-md-regu: 400 1rem 'Open Sans', sans-serif;
+  --body-md-semi: 600 1rem 'Open Sans', sans-serif;
+  --body-sm-regu: 400 .875rem 'Open Sans', sans-serif;
+  --body-sm-semi: 600 .875rem 'Open Sans', sans-serif;
+  --body-xs-regu: 400 .75rem 'Open Sans', sans-serif;
+  --body-xs-semi: 600 .75rem 'Open Sans', sans-serif;
 }
 
 body {
@@ -48,17 +45,10 @@ body {
   display: grid;
   grid-template-columns: 33.6% 66.4%;
   gap: 1.25rem;
-  height: 100vh;
+  height: calc(100vh - 1.25rem);
+  margin-top: 1.25rem;
   overflow: hidden;
-
 }
-
-
-/* img {
-  max-width: 100%;
-  height: auto;
-} */
-
 
 aside {
   margin-left: auto;
@@ -71,13 +61,13 @@ aside {
 
   & div {
     padding: 2rem;
-    
+
     & h1 {
       font: var(--logo);
       color: #FF598B;
       margin-bottom: .25rem;
     }
-    
+
     & img {
       height: 3rem;
       margin-bottom: 1rem;
@@ -90,4 +80,12 @@ main {
   overflow: auto;
   border-radius: .75rem;
   padding: 5rem 8.125rem;
+  /* margin-right: auto; */
+  
+}
+
+strong {
+  color: var(--brand-light);
+  font: var(--body-sm-semi);
+  text-decoration: underline;
 }
