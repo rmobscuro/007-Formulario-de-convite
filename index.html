@@ -217,11 +217,20 @@
           <div class="grid">
             <div>
               <label>Estilo</label>
-              <input type="checkbox" name="estilo" id="">
+              <div class="checkbox">
+                <div class="toggle"></div>
+                <input type="checkbox" name="estilo" id="toggle" class="toggle-claro">
+                <label for="toggle" class="label-toggle"></label>
+              </div>
             </div>
+            
             <div>
               <label>Foto de capa</label>
               <input type="file" name="imag" accept="image/*">
+              <div class="error">
+                <img src="./assets/icons/circle-alert.svg" alt="Ícone de alerta">
+                <span>Error message</span>
+              </div>
             </div>
           </div>
         </fieldset>

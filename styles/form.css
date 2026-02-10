@@ -23,8 +23,15 @@ label {
 
 .grid {
   display: grid;
-  grid-template-columns: 1fr 1fr;
   gap: 1rem;
+}
+.event .grid {
+  grid-template-columns: 1fr 1fr;
+  
+}
+.custom .grid {
+  grid-template-columns: 30% 1fr;
+
 }
 
 fieldset+fieldset {
@@ -265,5 +272,44 @@ textarea:focus-within {
     label {
       padding-top: .5rem;
     }
+  }
+}
+
+.checkbox {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: .75rem;
+  height: 3rem;
+  margin-top: .75rem;
+
+  & [type="checkbox"] {
+    all: unset;
+    position: absolute;
+    inset: 0;
+  }
+  .toggle {
+    width: 4rem;
+    height: 2rem;
+    background-image: url(../assets/icons/toggle-off.svg);
+  }
+  
+  &:hover, &:focus-within {
+    .toggle {
+      border: 1px solid var(--brand-light);
+      border-radius: 1rem;
+    }
+  }
+  
+  &:has(:checked) .toggle{
+    background-image: url(../assets/icons/toggle-on.svg);
+  }
+
+  .label-toggle::before {
+    content: "Escuro";
+  }
+
+  .toggle-claro:checked + .label-toggle::before {
+    content: "Claro";
   }
 }
