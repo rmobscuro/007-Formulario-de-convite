@@ -9,7 +9,7 @@ fieldset {
 }
 
 legend {
-  font: var(--heading-sd);
+  font: 700 1.125rem 'Baloo 2', sans-serif;
   color: var(--text-heading);
   margin-bottom: 1.5rem;
   display: flex;
@@ -19,17 +19,6 @@ legend {
 
 label {
   display: block;
-}
-
-.grid {
-  display: grid;
-  gap: 1rem;
-  grid-template-columns: 1fr 1fr;
-}
-
-.custom .grid {
-  grid-template-columns: 30% 1fr;
-
 }
 
 fieldset+fieldset {
@@ -65,72 +54,6 @@ input[type="datetime-local"] {
   }
 }
 
-.radio-wrapper {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  border: 2px solid var(--input-stroke);
-  height: 3rem;
-  border-radius: .5rem;
-  background-color: var(--input-base);
-  margin-top: .75rem;
-
-  .radio-inner {
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    position: relative;
-    gap: .5rem;
-    font: var(--body-sm-regu);
-    color: var(--text-body);
-
-    & img {
-      width: 1rem;
-      object-fit: 1/1;
-    }
-
-    & input,
-    & input:hover,
-    & input:focus {
-      all: unset;
-      position: absolute;
-      inset: 0;
-      cursor: pointer;
-      appearance: none;
-    }
-
-    &:has(:checked) {
-      border-radius: .25rem;
-      margin: .25rem;
-      color: var(--text-heading);
-      background-color: var(--shape-button);
-
-      img {
-        filter: invert(78%) sepia(50%) saturate(4607%) hue-rotate(182deg) brightness(99%) contrast(108%);
-      }
-    }
-  }
-}
-
-textarea {
-  overflow: hidden;
-  height: 7.7rem;
-}
-
-.error {
-  display: none;
-  align-items: center;
-  gap: .5rem;
-  font: var(--body-xs-regu);
-  color: var(--danger);
-  margin-top: .5rem;
-
-  img {
-    width: 1rem;
-    object-fit: 1/1;
-    filter: invert(69%) sepia(47%) saturate(6059%) hue-rotate(324deg) brightness(95%) contrast(111%);
-  }
-}
-
 input:focus-within,
 textarea:focus-within {
   outline: 1px solid var(--brand-light);
@@ -149,187 +72,26 @@ textarea:focus-within {
   }
 }
 
-.radio-colors {
-  display: flex;
-  justify-content: space-between;
-  gap: .75rem;
-
+textarea {
+  overflow: hidden;
+  height: 7.7rem;
 }
 
-.radio-color input[type="radio"] {
-  appearance: none;
-  -webkit-appearance: none;
-  -moz-appearance: none;
-  border-radius: 50%;
-  border: .5rem solid var(--shape-button);
-  cursor: pointer;
+.grid {
+  display: grid;
+  gap: 1rem;
+  grid-template-columns: 1fr 1fr;
 }
 
-.radio-color input[type="radio"]:hover {
-  border: .5rem solid var(--shape-hover);
-}
+.custom .grid {
+  grid-template-columns: 30% 1fr;
 
-.radio-color input[type="radio"]:checked {
-  border: .5rem solid var(--shape-button);
-  outline: 2px solid #59B2FF;
-}
-
-.radio-color:nth-child(1) input {
-  background-color: var(--brand-light);
-}
-
-.radio-color:nth-child(2) input {
-  background-color: #6A59FF;
-}
-
-.radio-color:nth-child(3) input {
-  background-color: #B259FF;
-}
-
-.radio-color:nth-child(4) input {
-  background-color: #FF59F9;
-}
-
-.radio-color:nth-child(5) input {
-  background-color: #FF598B;
-}
-
-.radio-color:nth-child(6) input {
-  background-color: var(--danger);
-}
-
-.radio-color:nth-child(7) input {
-  background-color: #FF8B59;
-}
-
-.radio-color:nth-child(8) input {
-  background-color: #FFCD59;
-}
-
-.radio-color:nth-child(9) input {
-  background-color: #E1FF59;
-}
-
-.radio-color:nth-child(10) input {
-  background-color: #59FF91;
-}
-
-.radio-color:nth-child(11) input {
-  background-color: #59FFF9;
 }
 
 #tema {
   label {
     font: var(--body-sm-regu);
     color: var(--text-heading);
-
-  }
-}
-
-.cards {
-  display: grid;
-  grid-template-columns: repeat(4, 1fr);
-
-  gap: .5rem;
-  margin-top: 1rem;
-
-  .card {
-    display: grid;
-    align-items: center;
-    justify-items: center;
-    background-color: var(--shape-button);
-    border: 2px solid var(--shape-button);
-    border-radius: .5rem;
-    padding: .25rem .25rem .5rem;
-    position: relative;
-
-    &:hover {
-      background-color: var(--shape-hover);
-    }
-
-    &:has(:checked) {
-      border: 2px solid var(--brand-light);
-    }
-
-    & input {
-      all: unset;
-      position: absolute;
-      inset: 0;
-      cursor: pointer;
-      appearance: none;
-      -webkit-appearance: none;
-      -moz-appearance: none;
-    }
-
-    img {
-      border-radius: .25rem;
-      width: 100%;
-      object-fit: cover;
-    }
-
-    label {
-      padding-top: .5rem;
-    }
-  }
-}
-
-.esp {
-  height: 3rem;
-  margin-top: .75rem;
-
-}
-
-.checkbox {
-  position: relative;
-  display: flex;
-  align-items: center;
-  gap: .75rem;
-
-  & [type="checkbox"] {
-    all: unset;
-    position: absolute;
-    inset: 0;
-  }
-
-  .toggle {
-    width: 4rem;
-    height: 2rem;
-    background-image: url(../assets/icons/toggle-off.svg);
-  }
-  
-  .check-box {
-    width: 1.25rem;
-    height: 1.25rem;
-    background-image: url(../assets/icons/checkbox-unchecked.svg);
-  }
-
-  &:hover, &:focus-within {
-
-    .toggle {
-      border: 1px solid var(--brand-light);
-      border-radius: 1rem;
-    }
-
-    .check-box {
-      border: 1px solid var(--brand-light);
-      border-radius: .25rem;
-    }
-  }
-  
-  &:has(:checked) .toggle{
-    background-image: url(../assets/icons/toggle-on.svg);
-  }
-
-  &:has(:checked) .check-box{
-    background-image: url(../assets/icons/checkbox-checked.svg);
-  }
-
-  .label-toggle::before {
-    content: "Escuro";
-  }
-
-  .toggle-claro:checked + .label-toggle::before {
-    content: "Claro";
   }
 }
 
@@ -349,7 +111,7 @@ textarea:focus-within {
     gap: .5rem;
     height: 2.5rem;
     padding-inline: .75rem;
-    font: var(body-sm-semi);
+    font: var(--body-sm-semi);
 
     img {
       width: 1rem;
@@ -370,5 +132,30 @@ textarea:focus-within {
     &::file-selector-button {
       display: none;
     }
+  }
+}
+
+.container-button {
+  margin-top: 3rem;
+  display: flex;
+  justify-content: end;
+}
+
+button {
+  all: unset;
+  height: 3rem;
+  border-radius: .5rem;
+  background-color: var(--brand-dark);
+  padding-inline: 1.25rem;
+  font: var(--body-md-semi);
+  color: var(--text-heading);
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: .75rem;
+
+  img {
+    height: 1.25rem;
+    width: 1.25rem;
   }
 }

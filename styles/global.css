@@ -4,10 +4,8 @@
   box-sizing: border-box;
 }
 
-
 :root {
   --brand-light: #59B2FF;
-  --brand-mid: #3487CF;
   --brand-dark: #1D6FB6;
 
   --danger: #FF5959;
@@ -21,20 +19,16 @@
   --text-body: #C8CDD0;
   --text-heading: #F9F9F9;
 
-  --logo: 400 2.5rem 'Leckerli One', cursive;
-  --heading-md: 700 1.75rem 'Baloo 2', sans-serif;
-  --heading-sd: 700 1.125rem 'Baloo 2', sans-serif;
   --body-md-regu: 400 1rem 'Open Sans', sans-serif;
   --body-md-semi: 600 1rem 'Open Sans', sans-serif;
   --body-sm-regu: 400 .875rem 'Open Sans', sans-serif;
   --body-sm-semi: 600 .875rem 'Open Sans', sans-serif;
   --body-xs-regu: 400 .75rem 'Open Sans', sans-serif;
-  --body-xs-semi: 600 .75rem 'Open Sans', sans-serif;
 }
 
 body {
   padding: 1.25rem;
-  padding-right: 1.25rem;
+  /* padding-right: 1.25rem; */
   font: var(--body-sm-regu);
   color: var(--text-body);
   background-color: var(--shape-background);
@@ -45,8 +39,7 @@ body {
   display: grid;
   grid-template-columns: 33.6% 66.4%;
   gap: 1.25rem;
-  height: calc(100vh - 1.25rem);
-  margin-top: 1.25rem;
+  height: calc(100vh - 2.5rem);
   overflow: hidden;
 }
 
@@ -63,7 +56,7 @@ aside {
     padding: 2rem;
 
     & h1 {
-      font: var(--logo);
+      font: 400 2.5rem 'Leckerli One', cursive;;
       color: #FF598B;
       margin-bottom: .25rem;
     }
@@ -80,12 +73,32 @@ main {
   overflow: auto;
   border-radius: .75rem;
   padding: 5rem 8.125rem;
-  /* margin-right: auto; */
-  
+}
+
+.error {
+  display: none;
+  align-items: center;
+  gap: .5rem;
+  font: var(--body-xs-regu);
+  color: var(--danger);
+  margin-top: .5rem;
+
+  img {
+    width: 1rem;
+    object-fit: 1/1;
+    filter: invert(69%) sepia(47%) saturate(6059%) hue-rotate(324deg) brightness(95%) contrast(111%);
+  }
 }
 
 strong {
   color: var(--brand-light);
   font: var(--body-sm-semi);
   text-decoration: underline;
+}
+
+hr {
+  border: none;
+  height: 1px;
+  margin-bottom: 2.5rem;
+  background-color: var(--input-stroke);
 }
